@@ -353,7 +353,7 @@ const companyLogo = useMemo(() => {
   }
 
   const serverOrigin =
-    process.env.NEXT_PUBLIC_SERVER_ORIGIN ||
+    process.env.NEXT_PUBLIC_LOCAL_URL ||
     "http://localhost:8000";
 
   return `${serverOrigin}/${job.companyLogo.replace(/^\/+/, "")}`;
