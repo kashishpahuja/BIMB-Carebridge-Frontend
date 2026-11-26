@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
 import {
   FiLock,
@@ -9,8 +9,15 @@ import {
   FiClock,
   FiCheckCircle,
 } from "react-icons/fi";
+  const page=()=>{
 
-export default function ResetPasswordPage() {
+  return(<Suspense>
+<ResetPasswordPage />
+
+  </Suspense>)
+}
+
+ function ResetPasswordPage() {
   const searchParams = useSearchParams();
   const router = useRouter();
 
@@ -446,3 +453,6 @@ export default function ResetPasswordPage() {
     </main>
   );
 }
+
+
+export default page
