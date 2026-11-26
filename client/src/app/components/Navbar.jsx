@@ -509,7 +509,7 @@ className="p-3 rounded-lg hover:bg-[#467B23]/10 transition-all duration-300"
 
           <li className="w-full mb-1">
             <Link
-              href="/employers"
+              href={process.env.NEXT_PUBLIC_ADMIN_URL || "http://localhost:3001"}
               onClick={() => setMenuOpen(false)}
               className="flex items-center gap-3 p-3 rounded-lg hover:bg-[#467B23]/10 transition-all duration-300 group"
             >
